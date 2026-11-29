@@ -210,7 +210,7 @@ export function QuestionsPage({ onStartStudy, onOpenDocument, editQuestionId, on
         </div>
         <select className="sort-select" value={docFilter} onChange={(e) => setDocFilter(e.target.value)} aria-label="Filtrar por documento">
           <option value="all">Todos os documentos</option>
-          {questions.some(q => q.documentId === 'visual-bank') && <option value="visual-bank">Banco local</option>}
+          {questions.some(q => q.documentId === 'visual-bank') && !documents.some(d => d.id === 'visual-bank') && <option value="visual-bank">Banco local</option>}
           {documents.map((d) => <option key={d.id} value={d.id}>{d.name}</option>)}
         </select>
         <select className="sort-select" value={disciplineFilter} onChange={(e) => setDisciplineFilter(e.target.value)} aria-label="Filtrar por disciplina">

@@ -17,6 +17,7 @@ export class AnatomiaDB extends Dexie {
   reviewItems!: Table<ReviewItemRecord, string>;
   studySessions!: Table<StudySessionRecord, string>;
   activeStudy!: Table<ActiveStudySession, string>;
+  installations!: Table<{ id: string }, string>;
 
   constructor() {
     super('anatomia-visual-db');
@@ -80,6 +81,7 @@ export class AnatomiaDB extends Dexie {
 
     // Aditiva: histórico, respostas e dados de usuários anteriores permanecem intactos.
     this.version(4).stores({ activeStudy: 'id' });
+    this.version(5).stores({ installations: 'id' });
   }
 }
 
