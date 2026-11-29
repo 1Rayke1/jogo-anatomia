@@ -47,6 +47,7 @@ const profile = fs.mkdtempSync(path.join(os.tmpdir(), 'quiz-filtros-'));
     await p.getByText(/13 acertos/).first().waitFor();
     await p.getByRole('button', { name: 'Revisão', exact: true }).click();
     const reviewButton = p.getByRole('button', { name: 'Iniciar revisão' });
+    await p.waitForFunction(() => { const button = [...document.querySelectorAll('button')].find(b => b.textContent.includes('Iniciar revisão')); return button && !button.disabled; });
     assert(await reviewButton.isEnabled());
     await reviewButton.click();
     await p.getByText(/QUESTÃO 1\//).waitFor();
