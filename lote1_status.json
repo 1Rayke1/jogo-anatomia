@@ -1,0 +1,44 @@
+{
+  "source": "preview_lote1.jpg (branch main do GitHub)",
+  "purpose": "Conferência técnica; não constitui validação anatômica nem liberação de questões.",
+  "future_questions_status": "needs_target_review",
+  "images": [
+    {
+      "file": "src/data/images/cranio_zigomaticos.jpg",
+      "structure_label": "Zigomáticos",
+      "source_preview_page_label": 10,
+      "status": "needs_target_review"
+    },
+    {
+      "file": "src/data/images/cranio_maxilares.jpg",
+      "structure_label": "Maxilares",
+      "source_preview_page_label": 11,
+      "status": "needs_target_review"
+    },
+    {
+      "file": "src/data/images/cranio_vomer.jpg",
+      "structure_label": "Vômer",
+      "source_preview_page_label": 12,
+      "status": "needs_target_review"
+    },
+    {
+      "file": "src/data/images/cranio_conchas_nasais_inferiores.jpg",
+      "structure_label": "Conchas nasais inferiores",
+      "source_preview_page_label": 13,
+      "status": "needs_target_review"
+    },
+    {
+      "file": "src/data/images/cranio_mandibula.jpg",
+      "structure_label": "Mandíbula",
+      "source_preview_page_label": 14,
+      "status": "needs_target_review"
+    },
+    {
+      "file": "src/data/images/cranio_palatinos.jpg",
+      "structure_label": "Palatinos",
+      "source_preview_page_label": 15,
+      "status": "needs_target_review",
+      "note": "A parte inferior da figura já está incompleta na prévia original; obter e conferir a fonte original."
+    }
+  ]
+}
